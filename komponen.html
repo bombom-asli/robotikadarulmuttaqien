@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Katalog Komponen - Robotika Darul Muttaqien 2</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0a051b;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .logo-font, .cyber-font {
+      font-family: 'Orbitron', sans-serif;
+    }
+    .glow {
+      box-shadow: 0 0 15px #ff007f;
+    }
+    .glow-hover:hover {
+      box-shadow: 0 0 20px #9d4edd;
+      transform: translateY(-3px);
+      transition: 0.3s ease;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+    }
+  </style>
+</head>
+<body class="text-white min-h-screen flex flex-col justify-between">
+
+  <nav class="w-full z-40 glass sticky top-0">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="logo-font text-2xl font-bold text-pink-500 flex items-center gap-2">
+        <i class="fa-solid fa-robot text-purple-400"></i>
+        RDM 2 SHOP
+      </div>
+      <div>
+        <a href="index.html" class="px-5 py-2 border border-pink-500/50 hover:bg-pink-500 text-white rounded-full font-semibold transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Kembali ke Beranda
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto px-6 py-12 flex-grow w-full">
+    
+    <div class="text-center mb-12">
+      <p class="text-pink-500 uppercase tracking-[3px] mb-2 font-semibold text-sm">Official Marketplace Link</p>
+      <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-wide">PROJECT <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-400">COMPONENTS</span></h1>
+      <p class="text-gray-400 max-w-2xl mx-auto text-sm md:text-base">
+        Pilih komponen robotik yang kamu butuhkan untuk project-mu di sini. Klik tombol beli untuk langsung diarahkan ke lapak resmi Tokopedia kami.
+      </p>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-4 justify-between items-center mb-10 w-full">
+      <div class="flex gap-2 overflow-x-auto pb-2 w-full md:w-auto">
+        <button class="px-4 py-1.5 bg-pink-500 text-xs font-bold rounded-full uppercase tracking-wider whitespace-nowrap">Semua</button>
+        <button class="px-4 py-1.5 glass border border-purple-500/20 text-xs font-bold rounded-full uppercase tracking-wider text-gray-400 hover:text-white whitespace-nowrap">Controller</button>
+        <button class="px-4 py-1.5 glass border border-purple-500/20 text-xs font-bold rounded-full uppercase tracking-wider text-gray-400 hover:text-white whitespace-nowrap">Sensor</button>
+        <button class="px-4 py-1.5 glass border border-purple-500/20 text-xs font-bold rounded-full uppercase tracking-wider text-gray-400 hover:text-white whitespace-nowrap">Kabel</button>
+      </div>
+      <div class="relative w-full md:w-72">
+        <input type="text" placeholder="Cari komponen..." class="w-full bg-purple-950/20 border border-purple-500/20 rounded-xl px-4 py-2 text-sm focus:outline-none focus:border-pink-500 text-white">
+        <i class="fa-solid fa-magnifying-glass absolute right-4 top-3 text-gray-500 text-xs"></i>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      
+      <div class="glass rounded-2xl overflow-hidden border border-purple-500/10 glow-hover flex flex-col justify-between p-4">
+        <div>
+          <div class="w-full h-36 bg-purple-950/30 rounded-xl mb-2 flex items-center justify-center text-pink-500 overflow-hidden relative">
+            <img 
+              id="img-comp-1" 
+              src="arduino.png" 
+              class="w-full h-full object-cover rounded-xl"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x300/180e29/ff007f?text=arduino.png';"
+            >
+          </div>
+          <div class="mb-2 text-center">
+            <button onclick="triggerUpload('file-comp-1')" class="text-[11px] text-pink-400 hover:text-pink-300 underline font-medium cursor-pointer">
+              <i class="fa-solid fa-image mr-1"></i>Ganti Gambar
+            </button>
+            <input type="file" id="file-comp-1" class="hidden" accept="image/*" onchange="previewImage(event, 'img-comp-1')">
+          </div>
+          <span class="text-[10px] bg-purple-500/20 text-purple-300 px-2 py-0.5 rounded-md font-semibold uppercase tracking-wider">Controller</span>
+          <h3 class="font-bold text-base md:text-lg mt-1 mb-1 tracking-wide text-white">Arduino Uno R3</h3>
+          <p class="text-xs text-gray-400 mb-3 line-clamp-2">Mikrokontroler utama untuk mengendalikan sensor dan program dasar robotika.</p>
+        </div>
+        <div>
+          <div class="text-pink-500 font-bold text-base mb-3">Rp 85.000</div>
+          <a href="https://tk.tokopedia.com/ZSQHWPjT5/" target="_blank" class="block text-center py-2.5 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl text-xs font-bold uppercase tracking-wider hover:opacity-90 transition">
+            <i class="fa-solid fa-basket-shopping mr-1"></i> Tokopedia
+          </a>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl overflow-hidden border border-purple-500/10 glow-hover flex flex-col justify-between p-4">
+        <div>
+          <div class="w-full h-36 bg-purple-950/30 rounded-xl mb-2 flex items-center justify-center text-pink-500 overflow-hidden relative">
+            <img 
+              id="img-comp-2" 
+              src="esp32.png" 
+              class="w-full h-full object-cover rounded-xl"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x300/180e29/ff007f?text=esp32.png';"
+            >
+          </div>
+          <div class="mb-2 text-center">
+            <button onclick="triggerUpload('file-comp-2')" class="text-[11px] text-pink-400 hover:text-pink-300 underline font-medium cursor-pointer">
+              <i class="fa-solid fa-image mr-1"></i>Ganti Gambar
+            </button>
+            <input type="file" id="file-comp-2" class="hidden" accept="image/*" onchange="previewImage(event, 'img-comp-2')">
+          </div>
+          <span class="text-[10px] bg-purple-500/20 text-purple-300 px-2 py-0.5 rounded-md font-semibold uppercase tracking-wider">Controller</span>
+          <h3 class="font-bold text-base md:text-lg mt-1 mb-1 tracking-wide text-white">ESP32 Wi-Fi Node</h3>
+          <p class="text-xs text-gray-400 mb-3 line-clamp-2">Modul mikrokontroler canggih IoT dengan koneksi Wi-Fi & Bluetooth internal.</p>
+        </div>
+        <div>
+          <div class="text-pink-500 font-bold text-base mb-3">Rp 65.000</div>
+          <a href="https://tk.tokopedia.com/ZSQHc2ouh/" target="_blank" class="block text-center py-2.5 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl text-xs font-bold uppercase tracking-wider hover:opacity-90 transition">
+            <i class="fa-solid fa-basket-shopping mr-1"></i> Tokopedia
+          </a>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl overflow-hidden border border-purple-500/10 glow-hover flex flex-col justify-between p-4">
+        <div>
+          <div class="w-full h-36 bg-purple-950/30 rounded-xl mb-2 flex items-center justify-center text-pink-500 overflow-hidden relative">
+            <img 
+              id="img-comp-3" 
+              src="jumper.png" 
+              class="w-full h-full object-cover rounded-xl"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x300/180e29/ff007f?text=jumper.png';"
+            >
+          </div>
+          <div class="mb-2 text-center">
+            <button onclick="triggerUpload('file-comp-3')" class="text-[11px] text-pink-400 hover:text-pink-300 underline font-medium cursor-pointer">
+              <i class="fa-solid fa-image mr-1"></i>Ganti Gambar
+            </button>
+            <input type="file" id="file-comp-3" class="hidden" accept="image/*" onchange="previewImage(event, 'img-comp-3')">
+          </div>
+          <span class="text-[10px] bg-purple-500/20 text-purple-300 px-2 py-0.5 rounded-md font-semibold uppercase tracking-wider">Kabel</span>
+          <h3 class="font-bold text-base md:text-lg mt-1 mb-1 tracking-wide text-white">Kabel Jumper Pack</h3>
+          <p class="text-xs text-gray-400 mb-3 line-clamp-2">Satu set kabel jumper isi 40pcs tipe Male-to-Male / Male-to-Female untuk mempermudah prototyping di breadboard.</p>
+        </div>
+        <div>
+          <div class="text-pink-500 font-bold text-base mb-3">Rp 12.000</div>
+          <a href="https://tk.tokopedia.com/ZSQHcSQmf/" target="_blank" class="block text-center py-2.5 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl text-xs font-bold uppercase tracking-wider hover:opacity-90 transition">
+            <i class="fa-solid fa-basket-shopping mr-1"></i> Tokopedia
+          </a>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl overflow-hidden border border-purple-500/10 glow-hover flex flex-col justify-between p-4">
+        <div>
+          <div class="w-full h-36 bg-purple-950/30 rounded-xl mb-2 flex items-center justify-center text-pink-500 overflow-hidden relative">
+            <img 
+              id="img-comp-4" 
+              src="hcsr04.png" 
+              class="w-full h-full object-cover rounded-xl"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x300/180e29/ff007f?text=hcsr04.png';"
+            >
+          </div>
+          <div class="mb-2 text-center">
+            <button onclick="triggerUpload('file-comp-4')" class="text-[11px] text-pink-400 hover:text-pink-300 underline font-medium cursor-pointer">
+              <i class="fa-solid fa-image mr-1"></i>Ganti Gambar
+            </button>
+            <input type="file" id="file-comp-4" class="hidden" accept="image/*" onchange="previewImage(event, 'img-comp-4')">
+          </div>
+          <span class="text-[10px] bg-purple-500/20 text-purple-300 px-2 py-0.5 rounded-md font-semibold uppercase tracking-wider">Sensor</span>
+          <h3 class="font-bold text-base md:text-lg mt-1 mb-1 tracking-wide text-white">Sensor HC-SR04</h3>
+          <p class="text-xs text-gray-400 mb-3 line-clamp-2">Sensor ultrasonic jarak untuk mendeteksi rintangan objek di depan robot.</p>
+        </div>
+        <div>
+          <div class="text-pink-500 font-bold text-base mb-3">Rp 18.000</div>
+          <a href="https://tk.tokopedia.com/ZSQHcpoE2/" target="_blank" class="block text-center py-2.5 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl text-xs font-bold uppercase tracking-wider hover:opacity-90 transition">
+            <i class="fa-solid fa-basket-shopping mr-1"></i> Tokopedia
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-purple-500/20 py-8 bg-[#05020c] w-full text-center text-sm text-gray-500">
+    <div>© 2026 Robotika Darul Muttaqien 2 - Marketplace Catalog. All Rights Reserved.</div>
+  </footer>
+
+  <script>
+    function triggerUpload(inputId) {
+      document.getElementById(inputId).click();
+    }
+
+    // Fungsi pratinjau untuk penanganan berkas lokal secara langsung di peramban
+    function previewImage(event, imgId) {
+      const file = event.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          document.getElementById(imgId).src = e.target.result;
+        }
+        reader.readAsDataURL(file);
+      }
+    }
+  </script>
+
+</body>
+</html>
